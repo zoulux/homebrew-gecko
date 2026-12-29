@@ -1,6 +1,6 @@
 cask "gecko" do
-  version "1.0.4"
-  sha256 "687d3d4bf4b6bb9db6efba4b4c2d4f387b4a1473427ac4bf262fbdcfd1ae33f3"
+  version "1.0.5"
+  sha256 "47949999575087c394b57d79e426ad945750d7752f19ec77a4ef3ba231a38421"
 
   url "https://github.com/zoulux/Gecko/releases/download/v#{version}/Gecko-v#{version}-macos-arm64.zip"
   name "Gecko"
